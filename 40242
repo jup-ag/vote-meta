@@ -1,1 +1,28 @@
-Placeholder
+This proposal serves as a one-year bridge ahead of a more comprehensive alignment plan launching in H1 2027. It will fund 2027 ASR at 25M JUP per quarter (100MJUP total)—roughly ~8.8% APY if the current staked balance (~1.168B $JUP) holds steady.
+
+That is half the current 200M JUP/year rate, intentionally sized to curb perp-hedged reward farming that adds short pressure to JUP. All tokens come from existing circulating $JUP already held in the DAO Hot Wallet—with no new emissions or cold wallet unlocks.
+
+**Where ASR Stands Today**
+ASR was created to put more $JUP into the hands of participants who are long-term aligned with Jupiter so that their governance power compounds over time. That model helped drive Jupiter DAO's participation, engagement, and staking base.
+
+Because ASR draws on DAO funds, it is always subject to a DAO vote. If no proposal passes, ASR ends after the Q4 2026 distribution. (Note: Q3 2026 ASR claims remain open separately on jup.ag/rewards/asr-2026-q3.)
+
+**The Proposal**
+
+We propose funding ASR for all of 2027 at 25M $JUP per quarter (100M $JUP total), paid from existing circulating $JUP already held in the DAO Hot Wallet. This halves the current rate of 50M $JUP per quarter. That reduction is deliberate and designed to better serve aligned token holders:
+
+**Closing the carry trade**: At ~18% annualized, ASR often creates a profitable stake-and-short trade that is net-negative for the Jupiter ecosystem. Traders can stake JUP to earn ASR, open an offsetting short via perpetuals, pay funding when favorable, and capture the spread with zero directional exposure. With only a 7-day unstaking cooldown, exit friction is low. That trade adds persistent short pressure while paying participants who aren't aligned with Jupiter's long-term vision.
+**Protecting supply discipline**: Following February 2026's Net-Zero Emissions vote (which passed with ~75% support to pause Team Reserve emissions and postpone Jupuary), halving ASR to 25M $JUP/quarter rewards committed stakers while bringing annual staking rewards comfortably below Jupiter's current open-market buyback pace.
+
+Core ASR mechanics remain unchanged:
+**Calculation**: Time-weighted average stake over the quarter, distributed pro-rata across eligible stakers (minimum 50 $JUP average stake during the quarter).
+**Claiming**: Rewards are not sent automatically; eligible stakers must actively claim them during each quarter's claim window at jup.ag/rewards (requiring ~0.01 SOL for gas). Any unclaimed rewards return to the community treasury after the claim deadline closes.
+**Auto-staking**: Upon claim, rewards are automatically added to your staked balance.
+
+**Proposal Options**
+This vote presents two straightforward choices:
+**Extend ASR Through 2027**: If this option receives a majority of votes, ASR will continue at 25M JUP per quarter (100MJUP total) for Q1–Q4 2027.
+**End ASR**: If this option receives a majority of votes, ASR ends after the Q4 2026 distribution. The 100M $JUP remains in the DAO Hot Wallet and cannot be moved or used without a future DAO vote.
+
+Q4 2026 ASR is unaffected by this vote, and all eligible stakers will receive their Q4 allocation as normal.
+$JUP stakers remain our primary alignment focus. Regardless of the outcome of this vote, the team will introduce a more comprehensive plan in early 2027 to further enshrine alignment between $JUP stakers and Jupiter. 
